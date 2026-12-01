@@ -42,4 +42,4 @@ A FGP possui diferentes setores e iniciativas, incluindo:
 
 ---
 
-*Free Game Plant © 2026 — Todos os direitos reservados.*
+*Free Game Plant © 2022-2026 — Todos os direitos reservados.*
