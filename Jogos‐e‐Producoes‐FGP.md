@@ -85,4 +85,4 @@ O objetivo é construir um conjunto de produções conectadas pela identidade cr
 
 ---
 
-*Free Game Plant © 2026 — Todos os direitos reservados.*
+*Free Game Plant © 2022-2026 — Todos os direitos reservados.*
