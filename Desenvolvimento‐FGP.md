@@ -140,4 +140,4 @@ O objetivo não é apenas criar muitos projetos, mas desenvolver criações que 
 
 ---
 
-*Free Game Plant © 2026 — Todos os direitos reservados.*
+*Free Game Plant © 2022-2026 — Todos os direitos reservados.*
