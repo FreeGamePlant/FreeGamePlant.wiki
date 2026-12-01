@@ -79,4 +79,4 @@ Cada personagem poderá receber uma página própria com:
 
 ---
 
-*Free Game Plant © 2026 — Todos os direitos reservados.*
+*Free Game Plant © 2022-2026 — Todos os direitos reservados.*
