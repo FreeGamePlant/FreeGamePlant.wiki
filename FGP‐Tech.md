@@ -101,4 +101,4 @@ A visão de longo prazo inclui uma equipe especializada, divisão de responsabil
 
 ---
 
-*Free Game Plant © 2026 — Todos os direitos reservados.*
+*Free Game Plant © 2022-2026 — Todos os direitos reservados.*
